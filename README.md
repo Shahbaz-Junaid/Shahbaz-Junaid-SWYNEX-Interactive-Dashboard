@@ -131,7 +131,7 @@ SWYNEX-Interactive-Dashboard/
 **Shahbaz Junaid**
 Data Analyst Intern, SWYNEX Technologies
 
-LinkedIn: *add your profile link here*
+LinkedIn: *nkedin.com/in/shahbaz-junaid*
 
 ---
 
